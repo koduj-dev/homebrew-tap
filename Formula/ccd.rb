@@ -1,36 +1,36 @@
 class Ccd < Formula
   desc "Shared context and collaboration layer for humans and AI agents"
   homepage "https://github.com/koduj-dev/context-commander"
-  version "0.1.0-beta.2"
+  version "0.1.0-beta.3"
   license "AGPL-3.0-only"
 
   on_macos do
     on_intel do
-      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.2/ccd-darwin-amd64"
-      sha256 "864c9821f94758a1baf4752240e7899f48784e440b023f401016b88015cd9830"
+      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.3/ccd-darwin-amd64"
+      sha256 "94ee1cbd54d8230fc2f6482915bd324ffcca28115f7074546b3d416b24c858c8"
     end
     on_arm do
-      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.2/ccd-darwin-arm64"
-      sha256 "8cf0148bec6a49dad76de24ca1c8fde03a9c438407a3d060646196bda5aa5bae"
+      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.3/ccd-darwin-arm64"
+      sha256 "3ed23961d18efb8967ee2f8437d55809adabad9a2205c89a9b6501f0a418cd58"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.2/ccd-linux-amd64"
-      sha256 "db07e90b7b6ff82f3fcc1d0ac3a726170cb03883a6cc21239e246354f38f7f5e"
+      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.3/ccd-linux-amd64"
+      sha256 "3d580a6a399072ba20a9026b6ed0f936675e0615125dffc2598145b644e52d73"
     end
     on_arm do
-      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.2/ccd-linux-arm64"
-      sha256 "5bb6bff705a668b85bb6777ffca2350893c1b144e2577b90634cbbc6d3941602"
+      url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.3/ccd-linux-arm64"
+      sha256 "b884d31af48d7979ddf74bb731d945c242a58fb7834072ffbe1bea9efa433714"
     end
   end
 
   # One page per command, generated from --help at release time (make man);
   # the same pages the .deb and .rpm ship.
   resource "man" do
-    url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.2/ccd-man.tar.gz"
-    sha256 "b47a565edc990a1901f80ecbcba54e13e71b536713ae14c059d4ab9b7b8f0640"
+    url "https://github.com/koduj-dev/context-commander/releases/download/v0.1.0-beta.3/ccd-man.tar.gz"
+    sha256 "e6a834ffc4d6ce749903eae0d80c872d1887d75b55e954836c88203ac0ebf1a0"
   end
 
   def install
